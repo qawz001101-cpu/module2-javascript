@@ -1,0 +1,70 @@
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #f4f4f9;
+    margin: 0;
+}
+
+#gallery-container {
+    width: 90%;
+    max-width: 900px;
+    padding: 20px;
+    background-color: #fff;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+    text-align: center;
+}
+
+#image-container {
+    /* Đặt kích thước khung chứa ảnh và văn bản */
+    height: 400px; 
+    border: 3px solid #333;
+    background-color: #ccc;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    position: relative; /* Quan trọng để căn chỉnh văn bản */
+    overflow: hidden; /* Cắt bớt nếu ảnh quá lớn */
+}
+
+/* Ảnh chính, giữ nguyên tỷ lệ và nằm gọn trong container */
+#main-image {
+    max-width: 100%;
+    max-height: 100%;
+    display: block;
+    margin: 0 auto; /* Căn giữa ảnh theo chiều ngang */
+}
+
+/* Văn bản hiển thị trên cùng */
+#image-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 1.5em;
+    font-weight: bold;
+    color: #333;
+    padding: 10px;
+    background-color: rgba(255, 255, 255, 0.8); /* Nền mờ cho văn bản */
+    z-index: 10;
+}
+
+.thumbnail-container {
+    margin-top: 20px;
+}
+
+.preview {
+    width: 150px;
+    height: 100px;
+    object-fit: cover; /* Đảm bảo ảnh nhỏ vừa khung mà không bị kéo giãn */
+    margin: 5px;
+    border: 2px solid transparent;
+    cursor: pointer;
+    transition: border-color 0.2s;
+}
+
+.preview:hover {
+    border-color: #007bff;
+}

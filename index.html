@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS Gallery: Công Nghệ Tương Lai</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="gallery-container">
+        
+        <div id="image-container">
+            <img id="main-image" src="" alt="Hình ảnh lớn sẽ hiển thị ở đây">
+            <p id="image-text">Hover over an image below to display here.</p>
+        </div>
+
+        <div class="thumbnail-container">
+            <h3>Robotics và AI</h3>
+            
+            <img class="preview" alt="Robot hình người được điều khiển bởi AI" 
+                 src="robot_humanoid.jpg" 
+                 onmouseover="upDate(this)" 
+                 onmouseout="unDo()">
+            
+            <img class="preview" alt="Chip xử lý quang tử" 
+                 src="chip_processor.jpg" 
+                 onmouseover="upDate(this)" 
+                 onmouseout="unDo()">
+            
+            <img class="preview" alt="Giao diện thực tế ảo (VR)" 
+                 src="vr_interface.jpg" 
+                 onmouseover="upDate(this)" 
+                 onmouseout="unDo()">
+            
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
